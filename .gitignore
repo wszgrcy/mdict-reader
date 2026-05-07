@@ -1,0 +1,23 @@
+dist/
+
+# dependencies
+node_modules/
+
+# IDEs and editors
+.idea/
+*.jpg
+
+.nyc_output
+coverage
+
+汉典.mdx
+汉典.mdd
+中国历代官制大辞典（修订版）.mdx
+中国历代官制大辞典（修订版）.mdd
+现代汉语分类大词典.mdx
+现代汉语分类大词典.mdd
+千篇汉语词典2021.mdd
+千篇汉语词典2021.mdx
+test.mdx
+test.mdd
+现代汉语词典.mdx

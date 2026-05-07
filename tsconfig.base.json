@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "declaration": true,
+    "outDir": "./dist/",
+    "sourceMap": false,
+    "noImplicitAny": false,
+    "removeComments": true,
+    "module": "commonjs",
+    "target": "es2022",
+    "esModuleInterop": true,
+    "types": [
+      "node",
+      "jasmine"
+    ]
+  },
+}

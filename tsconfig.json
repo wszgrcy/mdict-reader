@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {},
+  "include": [],
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.main.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    }
+  ]
+}

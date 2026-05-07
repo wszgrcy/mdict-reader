@@ -1,0 +1,7 @@
+lib
+src
+script
+*.lock
+*.md
+*.json
+*.log
